@@ -1,15 +1,21 @@
 {
-  "publishedAt": "2026-11-21T22:13:19.428Z",
+  "publishedAt": "2026-11-22T17:43:00.521Z",
   "current": [
-    "assets/Demo-BQdxt10V.js",
+    "assets/Demo-56ed8ec0.js",
+    "assets/Homework-Cpxs2Cs8.js",
     "assets/Homework-h05EA_0s.css",
-    "assets/Homework-r-_Uzyfv.js",
-    "assets/answers-2qxrkAZp.css",
-    "assets/answers-Bg2esuEZ.js",
-    "assets/index-KJSsmCv8.js",
+    "assets/answers-BcYLA2dv.css",
+    "assets/answers-VeZ6qmGc.js",
+    "assets/index-ByeOov3K.js",
     "assets/index-giGz_36k.css",
     "icon-192.png",
     "index.html"
   ],
-  "retired": {}
+  "retired": {
+    "assets/Demo-BQdxt10V.js": "2026-11-22T17:43:00.521Z",
+    "assets/Homework-r-_Uzyfv.js": "2026-11-22T17:43:00.521Z",
+    "assets/answers-2qxrkAZp.css": "2026-11-22T17:43:00.521Z",
+    "assets/answers-Bg2esuEZ.js": "2026-11-22T17:43:00.521Z",
+    "assets/index-KJSsmCv8.js": "2026-11-22T17:43:00.521Z"
+  }
 }
